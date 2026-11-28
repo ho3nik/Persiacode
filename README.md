@@ -1,4 +1,4 @@
-# axumitecode
+# PERSIAcode
 
 Watershed and cropland monitoring on Google Earth Engine. It runs from the command line on free satellite and global datasets, with no field data. It is set up for Iran by default and for Eritrea with `REGION=eritrea`.
 
