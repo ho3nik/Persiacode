@@ -1,0 +1,12 @@
+earthengine-api
+geemap
+numpy
+pandas
+scipy
+scikit-image
+pillow
+matplotlib
+pyproj
+shapely
+rasterio
+geopandas
